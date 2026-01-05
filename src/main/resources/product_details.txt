@@ -1,0 +1,95 @@
+Title: Wireless Bluetooth Headphones
+Description: Over-ear wireless headphones designed for immersive sound and long-lasting comfort.
+Price: $79.99
+Category: Electronics
+Features: Bluetooth 5.0 connectivity, Noise isolation, 20-hour battery life, Built-in microphone
+
+Title: Smart Fitness Watch
+Description: A lightweight smartwatch that tracks daily activity and health metrics in real time.
+Price: $129.99
+Category: Wearables
+Features: Heart rate monitor, Sleep tracking, Waterproof design, Mobile notifications
+
+Title: Stainless Steel Water Bottle
+Description: Durable insulated water bottle that keeps beverages cold or hot for hours.
+Price: $24.99
+Category: Home & Kitchen
+Features: Double-wall insulation, Leak-proof lid, BPA-free materials, 750ml capacity
+
+Title: Portable Power Bank
+Description: Compact power bank for charging smartphones and tablets on the go.
+Price: $39.99
+Category: Accessories
+Features: 10,000mAh capacity, Fast charging support, Dual USB ports, LED battery indicator
+
+Title: Ergonomic Office Chair
+Description: Adjustable office chair designed to support proper posture during long work hours.
+Price: $199.99
+Category: Furniture
+Features: Lumbar support, Height adjustable, Breathable mesh back, Swivel base
+
+Title: Non-Stick Cookware Set
+Description: Versatile cookware set suitable for everyday cooking needs.
+Price: $149.99
+Category: Kitchen
+Features: Non-stick coating, Heat-resistant handles, Oven safe, Includes 8 pieces
+
+Title: Wireless Gaming Mouse
+Description: High-precision wireless mouse built for competitive gaming performance.
+Price: $59.99
+Category: Gaming
+Features: Adjustable DPI settings, Low-latency wireless connection, Programmable buttons, Rechargeable battery
+
+Title: LED Desk Lamp
+Description: Modern desk lamp with adjustable brightness for work or study environments.
+Price: $34.99
+Category: Lighting
+Features: Touch controls, Multiple brightness levels, Energy-efficient LEDs, USB charging port
+
+Title: Mechanical Keyboard
+Description: High-quality mechanical keyboard designed for typing accuracy and gaming performance.
+Price: $109.99
+Category: Computer Accessories
+Features: Mechanical switches, RGB backlighting, Anti-ghosting keys, USB connection
+
+Title: Noise Cancelling Earbuds
+Description: Compact in-ear earbuds that reduce ambient noise for a focused listening experience.
+Price: $89.99
+Category: Audio
+Features: Active noise cancellation, Touch controls, Charging case included, 18-hour total battery life
+
+Title: Smart Home Security Camera
+Description: Indoor security camera that provides real-time monitoring through a mobile app.
+Price: $69.99
+Category: Smart Home
+Features: 1080p HD video, Motion detection alerts, Night vision, Two-way audio
+
+Title: Electric Toothbrush
+Description: Rechargeable electric toothbrush for improved oral hygiene and gum care.
+Price: $49.99
+Category: Personal Care
+Features: Multiple brushing modes, Timer function, Long battery life, Replaceable brush heads
+
+Title: Laptop Backpack
+Description: Stylish and durable backpack designed to protect laptops and daily essentials.
+Price: $54.99
+Category: Bags & Accessories
+Features: Padded laptop compartment, Water-resistant fabric, USB charging port, Multiple storage pockets
+
+Title: Air Fryer
+Description: Countertop air fryer that cooks crispy meals with little to no oil.
+Price: $119.99
+Category: Home Appliances
+Features: Rapid air circulation, Adjustable temperature control, Non-stick basket, Easy-to-clean design
+
+Title: Yoga Mat
+Description: Comfortable and non-slip yoga mat suitable for all fitness levels.
+Price: $29.99
+Category: Fitness
+Features: Non-slip surface, Cushioned support, Lightweight design, Easy to roll and carry
+
+Title: Portable Bluetooth Speaker
+Description: Compact speaker delivering powerful sound for indoor and outdoor use.
+Price: $64.99
+Category: Audio
+Features: Waterproof design, Deep bass output, 12-hour battery life, Hands-free calling
